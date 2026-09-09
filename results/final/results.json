@@ -1,0 +1,591 @@
+{
+  "tool_comparison": {
+    "regex": {
+      "leakage": 0.6757286720368715,
+      "ci": [
+        0.6720506478711148,
+        0.6792026999889875
+      ],
+      "strict_f1": 0.4545,
+      "char_recall": 0.3243,
+      "char_precision": 0.9991
+    },
+    "presidio": {
+      "leakage": 0.6073153970558601,
+      "ci": [
+        0.6036095277971143,
+        0.6111872320732974
+      ],
+      "strict_f1": 0.1749,
+      "char_recall": 0.3927,
+      "char_precision": 0.6426
+    },
+    "gliner-zeroshot": {
+      "leakage": 0.655528400254215,
+      "ci": [
+        0.6501263341574115,
+        0.6615554920448534
+      ],
+      "strict_f1": 0.309,
+      "char_recall": 0.3445,
+      "char_precision": 0.9379
+    },
+    "liquid-pii": {
+      "leakage": 0.63214656628965,
+      "ci": [
+        0.6272067596226445,
+        0.6370095839694805
+      ],
+      "strict_f1": 0.2785,
+      "char_recall": 0.3679,
+      "char_precision": 0.9737
+    },
+    "gliner-finetuned": {
+      "leakage": 0.026111286214005602,
+      "ci": [
+        0.023575216937755328,
+        0.02886120964390526
+      ],
+      "strict_f1": 0.9646,
+      "char_recall": 0.9739,
+      "char_precision": 0.9889
+    },
+    "encoder-lfm": {
+      "leakage": 0.0063812087611154755,
+      "ci": [
+        0.0054531704016239635,
+        0.007364575502051052
+      ],
+      "strict_f1": 0.9821,
+      "char_recall": 0.9955,
+      "char_precision": 0.9964
+    },
+    "encoder-lfm-hn": {
+      "leakage": 0.007164004815616631,
+      "ci": [
+        0.006157105113074213,
+        0.008225636610398435
+      ],
+      "strict_f1": 0.984,
+      "char_recall": 0.9955,
+      "char_precision": 0.9963
+    },
+    "encoder-lfm350": {
+      "leakage": 0.005298728408521414,
+      "ci": [
+        0.004471182046902777,
+        0.006142132894591201
+      ],
+      "strict_f1": 0.9861,
+      "char_recall": 0.9958,
+      "char_precision": 0.9968
+    },
+    "encoder-muril": {
+      "leakage": 0.004483638787415312,
+      "ci": [
+        0.00362150845384579,
+        0.0054183495410224936
+      ],
+      "strict_f1": 0.9901,
+      "char_recall": 0.997,
+      "char_precision": 0.9957
+    }
+  },
+  "per_language": {
+    "en": {
+      "gliner-finetuned": 0.0079,
+      "encoder-lfm": 0.0171,
+      "encoder-lfm-hn": 0.0164,
+      "encoder-lfm350": 0.0149,
+      "encoder-muril": 0.0118
+    },
+    "kok": {
+      "gliner-finetuned": 0.0161,
+      "encoder-lfm": 0.0041,
+      "encoder-lfm-hn": 0.0027,
+      "encoder-lfm350": 0.0032,
+      "encoder-muril": 0.0021
+    },
+    "mr": {
+      "gliner-finetuned": 0.0271,
+      "encoder-lfm": 0.0071,
+      "encoder-lfm-hn": 0.0085,
+      "encoder-lfm350": 0.0059,
+      "encoder-muril": 0.003
+    },
+    "mai": {
+      "gliner-finetuned": 0.0113,
+      "encoder-lfm": 0.0019,
+      "encoder-lfm-hn": 0.0013,
+      "encoder-lfm350": 0.0012,
+      "encoder-muril": 0.0005
+    },
+    "or": {
+      "gliner-finetuned": 0.0216,
+      "encoder-lfm": 0.0027,
+      "encoder-lfm-hn": 0.004,
+      "encoder-lfm350": 0.0029,
+      "encoder-muril": 0.0007
+    },
+    "te": {
+      "gliner-finetuned": 0.0257,
+      "encoder-lfm": 0.0019,
+      "encoder-lfm-hn": 0.004,
+      "encoder-lfm350": 0.0006,
+      "encoder-muril": 0.0011
+    },
+    "gu": {
+      "gliner-finetuned": 0.0174,
+      "encoder-lfm": 0.0053,
+      "encoder-lfm-hn": 0.0058,
+      "encoder-lfm350": 0.0053,
+      "encoder-muril": 0.0025
+    },
+    "as": {
+      "gliner-finetuned": 0.0167,
+      "encoder-lfm": 0.0068,
+      "encoder-lfm-hn": 0.0066,
+      "encoder-lfm350": 0.0065,
+      "encoder-muril": 0.0016
+    },
+    "hi": {
+      "gliner-finetuned": 0.0184,
+      "encoder-lfm": 0.004,
+      "encoder-lfm-hn": 0.0066,
+      "encoder-lfm350": 0.0039,
+      "encoder-muril": 0.0019
+    },
+    "kn": {
+      "gliner-finetuned": 0.0289,
+      "encoder-lfm": 0.0039,
+      "encoder-lfm-hn": 0.0056,
+      "encoder-lfm350": 0.0045,
+      "encoder-muril": 0.0025
+    },
+    "ne": {
+      "gliner-finetuned": 0.0104,
+      "encoder-lfm": 0.0034,
+      "encoder-lfm-hn": 0.003,
+      "encoder-lfm350": 0.0018,
+      "encoder-muril": 0.0005
+    },
+    "bn": {
+      "gliner-finetuned": 0.0321,
+      "encoder-lfm": 0.0073,
+      "encoder-lfm-hn": 0.0069,
+      "encoder-lfm350": 0.0037,
+      "encoder-muril": 0.0022
+    },
+    "ur": {
+      "gliner-finetuned": 0.0044,
+      "encoder-lfm": 0.0037,
+      "encoder-lfm-hn": 0.0043,
+      "encoder-lfm350": 0.0029,
+      "encoder-muril": 0.0013
+    },
+    "doi": {
+      "gliner-finetuned": 0.0237,
+      "encoder-lfm": 0.0081,
+      "encoder-lfm-hn": 0.0081,
+      "encoder-lfm350": 0.0069,
+      "encoder-muril": 0.0013
+    },
+    "ml": {
+      "gliner-finetuned": 0.0435,
+      "encoder-lfm": 0.0041,
+      "encoder-lfm-hn": 0.0048,
+      "encoder-lfm350": 0.0036,
+      "encoder-muril": 0.002
+    },
+    "pa": {
+      "gliner-finetuned": 0.0087,
+      "encoder-lfm": 0.0044,
+      "encoder-lfm-hn": 0.0045,
+      "encoder-lfm350": 0.0029,
+      "encoder-muril": 0.0004
+    },
+    "sd": {
+      "gliner-finetuned": 0.0045,
+      "encoder-lfm": 0.0083,
+      "encoder-lfm-hn": 0.0123,
+      "encoder-lfm350": 0.0068,
+      "encoder-muril": 0.0036
+    },
+    "ks": {
+      "gliner-finetuned": 0.009,
+      "encoder-lfm": 0.0074,
+      "encoder-lfm-hn": 0.0108,
+      "encoder-lfm350": 0.0077,
+      "encoder-muril": 0.0069
+    },
+    "ta": {
+      "gliner-finetuned": 0.0773,
+      "encoder-lfm": 0.0093,
+      "encoder-lfm-hn": 0.0101,
+      "encoder-lfm350": 0.0077,
+      "encoder-muril": 0.003
+    },
+    "brx": {
+      "gliner-finetuned": 0.083,
+      "encoder-lfm": 0.0031,
+      "encoder-lfm-hn": 0.0035,
+      "encoder-lfm350": 0.0022,
+      "encoder-muril": 0.001
+    },
+    "sa": {
+      "gliner-finetuned": 0.0212,
+      "encoder-lfm": 0.0081,
+      "encoder-lfm-hn": 0.0082,
+      "encoder-lfm350": 0.0059,
+      "encoder-muril": 0.0062
+    },
+    "mni": {
+      "gliner-finetuned": 0.0601,
+      "encoder-lfm": 0.0144,
+      "encoder-lfm-hn": 0.0143,
+      "encoder-lfm350": 0.0143,
+      "encoder-muril": 0.0167
+    },
+    "sat": {
+      "gliner-finetuned": 0.023,
+      "encoder-lfm": 0.0109,
+      "encoder-lfm-hn": 0.0135,
+      "encoder-lfm350": 0.007,
+      "encoder-muril": 0.0309
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "strict_f1": 0.9901,
+      "char_recall": 0.997,
+      "char_precision": 0.9957,
+      "leakage": 0.003,
+      "detection_recall": 0.9972
+    },
+    {
+      "threshold": 0.1,
+      "strict_f1": 0.9901,
+      "char_recall": 0.997,
+      "char_precision": 0.9957,
+      "leakage": 0.003,
+      "detection_recall": 0.9972
+    },
+    {
+      "threshold": 0.2,
+      "strict_f1": 0.9901,
+      "char_recall": 0.997,
+      "char_precision": 0.9957,
+      "leakage": 0.003,
+      "detection_recall": 0.9972
+    },
+    {
+      "threshold": 0.3,
+      "strict_f1": 0.9901,
+      "char_recall": 0.9968,
+      "char_precision": 0.9957,
+      "leakage": 0.0032,
+      "detection_recall": 0.9971
+    },
+    {
+      "threshold": 0.4,
+      "strict_f1": 0.9904,
+      "char_recall": 0.9965,
+      "char_precision": 0.9959,
+      "leakage": 0.0035,
+      "detection_recall": 0.9969
+    },
+    {
+      "threshold": 0.5,
+      "strict_f1": 0.9906,
+      "char_recall": 0.9955,
+      "char_precision": 0.996,
+      "leakage": 0.0045,
+      "detection_recall": 0.9961
+    },
+    {
+      "threshold": 0.6,
+      "strict_f1": 0.9914,
+      "char_recall": 0.9936,
+      "char_precision": 0.9967,
+      "leakage": 0.0064,
+      "detection_recall": 0.9942
+    },
+    {
+      "threshold": 0.7,
+      "strict_f1": 0.9918,
+      "char_recall": 0.9919,
+      "char_precision": 0.9973,
+      "leakage": 0.0081,
+      "detection_recall": 0.9925
+    },
+    {
+      "threshold": 0.8,
+      "strict_f1": 0.9916,
+      "char_recall": 0.9903,
+      "char_precision": 0.9977,
+      "leakage": 0.0097,
+      "detection_recall": 0.9906
+    },
+    {
+      "threshold": 0.9,
+      "strict_f1": 0.9911,
+      "char_recall": 0.9873,
+      "char_precision": 0.9984,
+      "leakage": 0.0127,
+      "detection_recall": 0.9874
+    }
+  ],
+  "docs_scored": 3982,
+  "transfer": [
+    {
+      "model": "LFM2.5-230M",
+      "params_m": 230,
+      "synthetic_leakage": 0.0063812087611154755,
+      "transfer_per": 0.0035101404056162248,
+      "ci_low": 0.0015600624024961,
+      "ci_high": 0.005850234009360375,
+      "entities": 2564
+    },
+    {
+      "model": "mDeBERTa",
+      "params_m": 278,
+      "synthetic_leakage": 0.004348005807675026,
+      "transfer_per": 0.0436817472698908,
+      "ci_low": 0.03627145085803432,
+      "ci_high": 0.0514820592823713,
+      "entities": 2564
+    },
+    {
+      "model": "XLM-R",
+      "params_m": 278,
+      "synthetic_leakage": 0.004371257175630472,
+      "transfer_per": 0.18486739469578783,
+      "ci_low": 0.16965678627145087,
+      "ci_high": 0.2000780031201248,
+      "entities": 2564
+    },
+    {
+      "model": "IndicBERTv2",
+      "params_m": 278,
+      "synthetic_leakage": 0.003445077685403808,
+      "transfer_per": 0.21372854914196568,
+      "ci_low": 0.19890795631825273,
+      "ci_high": 0.22932917316692666,
+      "entities": 2564
+    },
+    {
+      "model": "MuRIL-base",
+      "params_m": 237,
+      "synthetic_leakage": 0.004483638787415312,
+      "transfer_per": 0.31786271450858034,
+      "ci_low": 0.2999219968798752,
+      "ci_high": 0.3358034321372855,
+      "entities": 2564
+    },
+    {
+      "model": "MuRIL-large",
+      "params_m": 505,
+      "synthetic_leakage": 0.0038687692792592765,
+      "transfer_per": 0.055772230889235566,
+      "ci_low": 0.04719188767550702,
+      "ci_high": 0.06474258970358815,
+      "entities": 2564
+    }
+  ],
+  "spearman_rho": -0.2571428571428571,
+  "seed_variance": {
+    "muril": {
+      "per_seed": {
+        "1": 0.28198127925117006,
+        "2": 0.35218408736349455,
+        "42": 0.31786271450858034
+      },
+      "mean": 0.3173426937077483,
+      "sd": 0.0286625351628095
+    },
+    "indicbert2": {
+      "per_seed": {
+        "1": 0.2948517940717629,
+        "2": 0.1673166926677067,
+        "42": 0.21372854914196568
+      },
+      "mean": 0.2252990119604784,
+      "sd": 0.05270488421333556
+    }
+  },
+  "scaling_curve": [
+    {
+      "train_docs": 1000,
+      "synthetic_leakage": 0.8878676945493627,
+      "transfer_per": 0.000390015600624025
+    },
+    {
+      "train_docs": 2500,
+      "synthetic_leakage": 0.5215811446906793,
+      "transfer_per": 0.11622464898595944
+    },
+    {
+      "train_docs": 5000,
+      "synthetic_leakage": 0.03313836630721778,
+      "transfer_per": 0.09399375975039001
+    },
+    {
+      "train_docs": 10000,
+      "synthetic_leakage": 0.010677544862222721,
+      "transfer_per": 0.3252730109204368
+    },
+    {
+      "train_docs": 22554,
+      "synthetic_leakage": 0.004483638787415312,
+      "transfer_per": 0.31786271450858034
+    }
+  ],
+  "ceiling_real_training_data": {
+    "pooled": 0.9336023477622891,
+    "per_lang": {
+      "hi": [
+        333,
+        341
+      ],
+      "ta": [
+        256,
+        265
+      ],
+      "or": [
+        71,
+        163
+      ],
+      "as": [
+        5,
+        6
+      ],
+      "bn": [
+        299,
+        315
+      ],
+      "ml": [
+        337,
+        345
+      ],
+      "mr": [
+        260,
+        269
+      ],
+      "pa": [
+        214,
+        223
+      ],
+      "te": [
+        276,
+        285
+      ],
+      "kn": [
+        229,
+        242
+      ],
+      "gu": [
+        265,
+        272
+      ]
+    }
+  },
+  "llm_arm": [
+    {
+      "tool": "LLM gpt-5-nano",
+      "strict_f1": 0.7696,
+      "leakage": 0.1175,
+      "char_recall": 0.8825,
+      "detection_recall": 0.8666
+    },
+    {
+      "tool": "regex",
+      "strict_f1": 0.4615,
+      "leakage": 0.6701,
+      "char_recall": 0.3299,
+      "detection_recall": 0.3384
+    },
+    {
+      "tool": "presidio",
+      "strict_f1": 0.1713,
+      "leakage": 0.6097,
+      "char_recall": 0.3903,
+      "detection_recall": 0.4669
+    },
+    {
+      "tool": "liquid-pii",
+      "strict_f1": 0.2854,
+      "leakage": 0.6228,
+      "char_recall": 0.3772,
+      "detection_recall": 0.3844
+    },
+    {
+      "tool": "gliner-zeroshot",
+      "strict_f1": 0.3107,
+      "leakage": 0.6663,
+      "char_recall": 0.3337,
+      "detection_recall": 0.3457
+    },
+    {
+      "tool": "gliner-finetuned",
+      "strict_f1": 0.9683,
+      "leakage": 0.0196,
+      "char_recall": 0.9804,
+      "detection_recall": 0.9836
+    },
+    {
+      "tool": "encoder-muril",
+      "strict_f1": 0.9895,
+      "leakage": 0.0057,
+      "char_recall": 0.9943,
+      "detection_recall": 0.9958
+    }
+  ],
+  "real_text_offshelf_and_gliner": [
+    {
+      "tool": "regex",
+      "display_name": "regex",
+      "params": "-",
+      "real_text_PER_recall": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 2564
+    },
+    {
+      "tool": "presidio",
+      "display_name": "Presidio",
+      "params": "-",
+      "real_text_PER_recall": 0.07410296411856475,
+      "ci_low": 0.06357254290171607,
+      "ci_high": 0.08463338533541341,
+      "n": 2564
+    },
+    {
+      "tool": "liquid-pii",
+      "display_name": "LFM2.5-PII (purpose-built)",
+      "params": "355M",
+      "real_text_PER_recall": 0.039781591263650544,
+      "ci_low": 0.032371294851794075,
+      "ci_high": 0.046801872074883,
+      "n": 2564
+    },
+    {
+      "tool": "gliner-zeroshot",
+      "display_name": "GLiNER zero-shot",
+      "params": "278M",
+      "real_text_PER_recall": 0.011310452418096724,
+      "ci_low": 0.0074102964118564745,
+      "ci_high": 0.015600624024960999,
+      "n": 2564
+    },
+    {
+      "tool": "gliner-finetuned",
+      "display_name": "GLiNER fine-tuned",
+      "params": "278M",
+      "real_text_PER_recall": 0.0436817472698908,
+      "ci_low": 0.03627145085803432,
+      "ci_high": 0.05187207488299532,
+      "n": 2564
+    }
+  ]
+}

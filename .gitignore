@@ -1,0 +1,40 @@
+# ---- secrets -------------------------------------------------------------
+.env
+.env.*
+*.key
+
+# ---- large artifacts: regenerate with REPRODUCE.md, never commit ----------
+models/
+indicphi/
+.venv/
+logs/
+
+# data: only the small gold fixture is tracked (see !data/gold below)
+data/*
+!data/gold/
+data/gold/*
+!data/gold/fixture.jsonl
+
+# result dirs are regenerable; only the frozen digest is tracked
+results/*
+!results/final/
+results/final/*
+!results/final/results.json
+!results/final/error_analysis.md
+results_full/
+results_scaling/
+results_seeds/
+results_arm/
+results_holdout/
+results_llm/
+
+# working drafts, not part of the harness
+paper/
+writing_kit/
+release/
+LAB_NOTES.md
+
+# ---- python --------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
