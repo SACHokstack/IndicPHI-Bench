@@ -36,7 +36,7 @@ BIO = ["O"] + [f"{p}-{l}" for l in PII_LABELS for p in ("B", "I")]
 LABEL2ID = {t: i for i, t in enumerate(BIO)}
 
 
-def load_encoder(base_model):
+def load_encoder(base_model, with_mlm_head=False):
     """Load the pretrained encoder body, verifying the weights actually arrived.
 
     LFM2.5 ships a checkpoint whose tensors are all prefixed `lfm2.` -- the attribute
@@ -44,24 +44,43 @@ def load_encoder(base_model):
     therefore matches nothing and silently returns a randomly initialised network, which
     trains happily and produces garbage. Load the head class and take its base_model, so
     the prefix lines up, then assert against the checkpoint that it really did load.
+
+    with_mlm_head also returns the MaskedLM model's pretrained `head` module
+    (dense -> act -> norm in NandiBERT), as (encoder, head).
     """
+    if with_mlm_head:  # no AutoModel fallback: without the MLM class there is no head
+        full = AutoModelForMaskedLM.from_pretrained(
+            base_model, trust_remote_code=True, dtype=torch.float32
+        )
+        if getattr(full, "head", None) is None:
+            raise RuntimeError(f"--mlm-head: {base_model} has no `head` module")
+        verify_pretrained(full.base_model, base_model, full.base_model_prefix + ".")
+        verify_pretrained(full.head, base_model, "head.")
+        return full.base_model, full.head
+
+    prefix = ""
     try:
         full = AutoModelForMaskedLM.from_pretrained(
             base_model, trust_remote_code=True, dtype=torch.float32
         )
         encoder = full.base_model
+        prefix = full.base_model_prefix + "."
     except Exception as exc:  # encoders with no MLM head
         print(f"  MaskedLM load failed ({exc}); falling back to AutoModel")
         encoder = AutoModel.from_pretrained(
             base_model, trust_remote_code=True, dtype=torch.float32
         )
 
-    verify_pretrained(encoder, base_model)
+    verify_pretrained(encoder, base_model, prefix)
     return encoder
 
 
-def verify_pretrained(encoder, base_model):
-    """Fail loudly if the encoder body is random rather than pretrained."""
+def verify_pretrained(encoder, base_model, prefix=""):
+    """Fail loudly if the encoder body is random rather than pretrained.
+
+    `prefix` names the module's own keys in the checkpoint. NandiBERT has both
+    `model.norm.weight` and `head.norm.weight`, which collide once unwrapped.
+    """
     import glob
 
     from safetensors import safe_open
@@ -75,7 +94,15 @@ def verify_pretrained(encoder, base_model):
     for f in files:
         with safe_open(f, "pt") as fh:
             for k in fh.keys():
-                ckpt[k.split(".", 1)[1] if k.startswith(("lfm2.", "model.")) else k] = f, k
+                ckpt[k] = f, k
+                # load_encoder() unwraps the MLM head (.base_model), dropping the
+                # leading module (bert./roberta./lfm2./model.). Index the
+                # unwrapped names too so locally-adapted checkpoints verify.
+                if "." in k:
+                    ckpt.setdefault(k.split(".", 1)[1], (f, k))
+            for k in fh.keys():
+                if prefix and k.startswith(prefix):
+                    ckpt[k[len(prefix):]] = f, k
 
     state = dict(encoder.named_parameters())
     checked = matched = 0
@@ -108,10 +135,19 @@ def verify_pretrained(encoder, base_model):
 class EncoderForTokenClassification(nn.Module):
     """Base encoder + linear BIO head."""
 
-    def __init__(self, base_model, num_labels, dropout=0.1, head_norm=False):
+    def __init__(self, base_model, num_labels, dropout=0.1, head_norm=False,
+                 mlm_head=False):
         super().__init__()
         self.config = AutoConfig.from_pretrained(base_model, trust_remote_code=True)
-        self.encoder = load_encoder(base_model)
+        if mlm_head:
+            # The classifier reads the pretrained MLM head's output, which ends in its
+            # own norm: no extra LayerNorm, no dropout.
+            if head_norm:
+                raise ValueError("mlm_head and head_norm are alternatives; pick one")
+            dropout = 0.0
+            self.encoder, self.mlm_head = load_encoder(base_model, with_mlm_head=True)
+        else:
+            self.encoder, self.mlm_head = load_encoder(base_model), None
         hidden = getattr(self.config, "hidden_size", None) or self.config.block_dim
         # Backbones differ wildly in output scale -- LFM2.5 emits std ~1.37, MuRIL
         # ~0.02. A fixed linear head on 0.02-scale features gets ~68x smaller
@@ -127,6 +163,8 @@ class EncoderForTokenClassification(nn.Module):
     def forward(self, input_ids=None, attention_mask=None, labels=None, **kw):
         out = self.encoder(input_ids=input_ids, attention_mask=attention_mask)
         seq = out.last_hidden_state if hasattr(out, "last_hidden_state") else out[0]
+        if self.mlm_head is not None:
+            seq = self.mlm_head(seq)
         if self.head_norm is not None:
             seq = self.head_norm(seq)
         logits = self.classifier(self.dropout(seq))
@@ -243,6 +281,10 @@ def collate(batch, pad_id):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base-model", default=str(ROOT / "models" / "LFM2.5-Encoder-230M"))
+    ap.add_argument("--tokenizer", default=None,
+                    help="tokenizer source (HF repo or local dir). Defaults to --base-model. "
+                         "Set this when the encoder was adapted to a different tokenizer "
+                         "(e.g. MuRIL with indictok-256k via swap_tokenizer.py + mlm_pretrain.py).")
     ap.add_argument("--output-dir", default=str(ROOT / "models" / "encoder-indicphi"))
     ap.add_argument("--train-file", default=str(ROOT / "indicphi" / "train.jsonl"))
     ap.add_argument("--eval-file", default=str(ROOT / "indicphi" / "eval.jsonl"))
@@ -269,15 +311,38 @@ def main():
     ap.add_argument("--head-norm", action="store_true",
                     help="LayerNorm before the classifier; required for backbones whose "
                          "output scale is small (e.g. MuRIL)")
+    ap.add_argument("--mlm-head", action="store_true",
+                    help="put the pretrained MaskedLM `head` between encoder and "
+                         "classifier, dropout 0, instead of --head-norm (NandiBERT's "
+                         "model card recommends this for NER)")
+    ap.add_argument("--optim", default="adamw_torch",
+                    help="HF Trainer optimizer. adafactor uses far less memory "
+                         "(needed for 565M+ models on 12GB GPUs)")
+    ap.add_argument("--optim-args", default=None,
+                    help="extra optimizer kwargs as 'k=v,k=v' (values eval()d). E.g. "
+                         "'relative_step=False,scale_parameter=False' to give Adafactor "
+                         "a fixed step size from --lr instead of T5-style relative steps")
+    ap.add_argument("--freeze-encoder", action="store_true",
+                    help="train the head (LayerNorm + classifier) only. Decisive probe "
+                         "when a transplanted body is suspected of anchoring training; "
+                         "also makes Adam fit any model size (frozen params take no "
+                         "optimizer states)")
+    ap.add_argument("--no-bf16", action="store_true",
+                    help="disable bf16 autocast (fp32 throughout). Precision probe: "
+                         "isolates whether bf16 forward/backward is corrupting a "
+                         "transplanted model's gradients")
     ap.add_argument("--smoke", action="store_true")
     args = ap.parse_args()
 
     if args.smoke:
         args.limit, args.eval_limit, args.epochs = 200, 50, 1
 
-    tokenizer = AutoTokenizer.from_pretrained(args.base_model, trust_remote_code=True)
+    tokenizer = AutoTokenizer.from_pretrained(args.tokenizer or args.base_model,
+                                              trust_remote_code=True)
     if tokenizer.pad_token_id is None:
         tokenizer.pad_token = tokenizer.eos_token
+    if tokenizer.model_max_length is not None and tokenizer.model_max_length > 10000:
+        tokenizer.model_max_length = args.max_len
 
     print(f"BIO tag set: {len(BIO)} tags over {len(PII_LABELS)} PII types")
     print("encoding train...", flush=True)
@@ -297,7 +362,14 @@ def main():
     print(f"train windows: {len(train_ds):,}   eval windows: {len(eval_ds):,}")
 
     model = EncoderForTokenClassification(args.base_model, len(BIO),
-                                          head_norm=args.head_norm)
+                                          head_norm=args.head_norm,
+                                          mlm_head=args.mlm_head)
+    if args.freeze_encoder:
+        for p in model.encoder.parameters():
+            p.requires_grad = False
+        n_frozen = sum(p.numel() for p in model.encoder.parameters())
+        print(f"  encoder frozen ({n_frozen / 1e6:.0f}M params); "
+              f"training head only")
     # safetensors refuses non-contiguous tensors, and some BERT-family checkpoints
     # (MuRIL) load with non-contiguous attention weights. Repack now so the first
     # checkpoint save does not fail an hour into the run.
@@ -334,10 +406,13 @@ def main():
         logging_steps=50,
         dataloader_num_workers=4,
         gradient_checkpointing=args.grad_checkpointing,
-        bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
+        bf16=not args.no_bf16 and torch.cuda.is_available()
+        and torch.cuda.is_bf16_supported(),
         report_to="none",
         seed=args.seed,
         data_seed=args.seed,
+        optim=args.optim,
+        optim_args=args.optim_args,
     )
 
     class ContiguousTrainer(Trainer):
@@ -369,9 +444,12 @@ def main():
     tokenizer.save_pretrained(out)
     (out / "bio_labels.json").write_text(json.dumps(BIO))
     (out / "meta.json").write_text(json.dumps({
-        "base_model": args.base_model, "max_len": args.max_len, "stride": args.stride,
+        "base_model": args.base_model, "tokenizer": args.tokenizer or args.base_model,
+        "max_len": args.max_len, "stride": args.stride,
         "epochs": args.epochs, "params_m": round(n_params / 1e6),
-        "head_norm": args.head_norm, "seed": args.seed,
+        "head_norm": args.head_norm, "mlm_head": args.mlm_head,
+        "seed": args.seed, "optim": args.optim,
+        "optim_args": args.optim_args, "freeze_encoder": args.freeze_encoder,
         "excluded_doc_types": list(excl_dt), "excluded_domains": list(excl_dom),
         "excluded_languages": list(excl_lang),
     }, indent=2))

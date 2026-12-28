@@ -1,0 +1,301 @@
+{
+  "encoder-muril": {
+    "hi": {
+      "tool": "encoder-muril",
+      "char_recall": 0.018494897959183673,
+      "flagged_share": 0.00594381767244643,
+      "flagged_outside_gold": 0.0009939837823698665,
+      "char_counts": {
+        "all": 26414,
+        "flagged": 157,
+        "outside_gold": 19115,
+        "outside_gold_flagged": 19
+      },
+      "ORG": {
+        "support": 232,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 248,
+        "detect_any": 0.08064516129032258,
+        "group_recall": 0.08064516129032258
+      },
+      "LOC": {
+        "support": 273,
+        "detect_any": 0.01098901098901099,
+        "group_recall": 0.007326007326007326
+      }
+    },
+    "ta": {
+      "tool": "encoder-muril",
+      "char_recall": 0.057462496821764554,
+      "flagged_share": 0.016622458001768346,
+      "flagged_outside_gold": 0.001960221839739912,
+      "char_counts": {
+        "all": 28275,
+        "flagged": 470,
+        "outside_gold": 20916,
+        "outside_gold_flagged": 41
+      },
+      "LOC": {
+        "support": 177,
+        "detect_any": 0.0847457627118644,
+        "group_recall": 0.0847457627118644
+      },
+      "PER": {
+        "support": 227,
+        "detect_any": 0.12334801762114538,
+        "group_recall": 0.12334801762114538
+      },
+      "ORG": {
+        "support": 160,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      }
+    },
+    "or": {
+      "tool": "encoder-muril",
+      "char_recall": 0.0112018226694513,
+      "flagged_share": 0.006979008872538411,
+      "flagged_outside_gold": 0.005289061926100051,
+      "char_counts": {
+        "all": 18484,
+        "flagged": 129,
+        "outside_gold": 13613,
+        "outside_gold_flagged": 72
+      },
+      "LOC": {
+        "support": 141,
+        "detect_any": 0.02127659574468085,
+        "group_recall": 0.014184397163120567
+      },
+      "ORG": {
+        "support": 95,
+        "detect_any": 0.031578947368421054,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 201,
+        "detect_any": 0.024875621890547265,
+        "group_recall": 0.01990049751243781
+      }
+    },
+    "as": {
+      "tool": "encoder-muril",
+      "char_recall": 0.060240963855421686,
+      "flagged_share": 0.009954058192955589,
+      "flagged_outside_gold": 0.0,
+      "char_counts": {
+        "all": 1306,
+        "flagged": 13,
+        "outside_gold": 1075,
+        "outside_gold_flagged": 0
+      },
+      "ORG": {
+        "support": 11,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "LOC": {
+        "support": 7,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 6,
+        "detect_any": 0.16666666666666666,
+        "group_recall": 0.16666666666666666
+      }
+    },
+    "bn": {
+      "tool": "encoder-muril",
+      "char_recall": 0.042693773824650574,
+      "flagged_share": 0.012999035679845708,
+      "flagged_outside_gold": 0.0009732886341516167,
+      "char_counts": {
+        "all": 25925,
+        "flagged": 337,
+        "outside_gold": 18494,
+        "outside_gold_flagged": 18
+      },
+      "PER": {
+        "support": 317,
+        "detect_any": 0.08832807570977919,
+        "group_recall": 0.08517350157728706
+      },
+      "ORG": {
+        "support": 136,
+        "detect_any": 0.029411764705882353,
+        "group_recall": 0.029411764705882353
+      },
+      "LOC": {
+        "support": 246,
+        "detect_any": 0.028455284552845527,
+        "group_recall": 0.024390243902439025
+      }
+    },
+    "ml": {
+      "tool": "encoder-muril",
+      "char_recall": 0.026215182960131075,
+      "flagged_share": 0.009748003733278025,
+      "flagged_outside_gold": 0.00016168148746968473,
+      "char_counts": {
+        "all": 19286,
+        "flagged": 188,
+        "outside_gold": 12370,
+        "outside_gold_flagged": 2
+      },
+      "ORG": {
+        "support": 128,
+        "detect_any": 0.0078125,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 311,
+        "detect_any": 0.06752411575562701,
+        "group_recall": 0.06752411575562701
+      },
+      "LOC": {
+        "support": 186,
+        "detect_any": 0.07526881720430108,
+        "group_recall": 0.05913978494623656
+      }
+    },
+    "mr": {
+      "tool": "encoder-muril",
+      "char_recall": 0.03385579937304075,
+      "flagged_share": 0.01136897001303781,
+      "flagged_outside_gold": 0.0007617886798202179,
+      "char_counts": {
+        "all": 19175,
+        "flagged": 218,
+        "outside_gold": 13127,
+        "outside_gold_flagged": 10
+      },
+      "ORG": {
+        "support": 144,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "LOC": {
+        "support": 222,
+        "detect_any": 0.02702702702702703,
+        "group_recall": 0.02702702702702703
+      },
+      "PER": {
+        "support": 252,
+        "detect_any": 0.10317460317460317,
+        "group_recall": 0.10317460317460317
+      }
+    },
+    "pa": {
+      "tool": "encoder-muril",
+      "char_recall": 0.05181529784984138,
+      "flagged_share": 0.014469208508909986,
+      "flagged_outside_gold": 0.0005542469170015242,
+      "char_counts": {
+        "all": 19697,
+        "flagged": 285,
+        "outside_gold": 14434,
+        "outside_gold_flagged": 8
+      },
+      "PER": {
+        "support": 223,
+        "detect_any": 0.10762331838565023,
+        "group_recall": 0.10762331838565023
+      },
+      "LOC": {
+        "support": 195,
+        "detect_any": 0.06666666666666667,
+        "group_recall": 0.06666666666666667
+      },
+      "ORG": {
+        "support": 146,
+        "detect_any": 0.0136986301369863,
+        "group_recall": 0.00684931506849315
+      }
+    },
+    "te": {
+      "tool": "encoder-muril",
+      "char_recall": 0.053144612097743356,
+      "flagged_share": 0.018754796623177285,
+      "flagged_outside_gold": 0.0012306355870855654,
+      "char_counts": {
+        "all": 20848,
+        "flagged": 391,
+        "outside_gold": 13814,
+        "outside_gold_flagged": 17
+      },
+      "PER": {
+        "support": 300,
+        "detect_any": 0.09333333333333334,
+        "group_recall": 0.09333333333333334
+      },
+      "LOC": {
+        "support": 205,
+        "detect_any": 0.05365853658536585,
+        "group_recall": 0.05365853658536585
+      },
+      "ORG": {
+        "support": 130,
+        "detect_any": 0.03076923076923077,
+        "group_recall": 0.023076923076923078
+      }
+    },
+    "kn": {
+      "tool": "encoder-muril",
+      "char_recall": 0.03942158719228783,
+      "flagged_share": 0.013761188576995678,
+      "flagged_outside_gold": 0.0005473453749315818,
+      "char_counts": {
+        "all": 16423,
+        "flagged": 226,
+        "outside_gold": 10962,
+        "outside_gold_flagged": 6
+      },
+      "PER": {
+        "support": 238,
+        "detect_any": 0.08403361344537816,
+        "group_recall": 0.08403361344537816
+      },
+      "ORG": {
+        "support": 99,
+        "detect_any": 0.010101010101010102,
+        "group_recall": 0.0
+      },
+      "LOC": {
+        "support": 178,
+        "detect_any": 0.0449438202247191,
+        "group_recall": 0.03932584269662921
+      }
+    },
+    "gu": {
+      "tool": "encoder-muril",
+      "char_recall": 0.03180260452364633,
+      "flagged_share": 0.011480581269069659,
+      "flagged_outside_gold": 0.0,
+      "char_counts": {
+        "all": 19337,
+        "flagged": 222,
+        "outside_gold": 12509,
+        "outside_gold_flagged": 0
+      },
+      "PER": {
+        "support": 241,
+        "detect_any": 0.13692946058091288,
+        "group_recall": 0.13692946058091288
+      },
+      "ORG": {
+        "support": 178,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "LOC": {
+        "support": 253,
+        "detect_any": 0.03557312252964427,
+        "group_recall": 0.02766798418972332
+      }
+    }
+  }
+}

@@ -1,0 +1,671 @@
+{
+  "docs": 3982,
+  "threshold_sweep": [
+    {
+      "threshold": 0.05,
+      "strict_f1": 0.9926,
+      "char_recall": 0.9975,
+      "char_precision": 0.9974,
+      "leakage": 0.0025,
+      "detection_recall": 0.9977
+    },
+    {
+      "threshold": 0.1,
+      "strict_f1": 0.9926,
+      "char_recall": 0.9975,
+      "char_precision": 0.9974,
+      "leakage": 0.0025,
+      "detection_recall": 0.9977
+    },
+    {
+      "threshold": 0.2,
+      "strict_f1": 0.9926,
+      "char_recall": 0.9975,
+      "char_precision": 0.9974,
+      "leakage": 0.0025,
+      "detection_recall": 0.9977
+    },
+    {
+      "threshold": 0.3,
+      "strict_f1": 0.9927,
+      "char_recall": 0.9975,
+      "char_precision": 0.9974,
+      "leakage": 0.0025,
+      "detection_recall": 0.9977
+    },
+    {
+      "threshold": 0.4,
+      "strict_f1": 0.9929,
+      "char_recall": 0.9974,
+      "char_precision": 0.9974,
+      "leakage": 0.0026,
+      "detection_recall": 0.9977
+    },
+    {
+      "threshold": 0.5,
+      "strict_f1": 0.9933,
+      "char_recall": 0.9972,
+      "char_precision": 0.9975,
+      "leakage": 0.0028,
+      "detection_recall": 0.9974
+    },
+    {
+      "threshold": 0.6,
+      "strict_f1": 0.9943,
+      "char_recall": 0.9959,
+      "char_precision": 0.998,
+      "leakage": 0.0041,
+      "detection_recall": 0.9961
+    },
+    {
+      "threshold": 0.7,
+      "strict_f1": 0.9946,
+      "char_recall": 0.9949,
+      "char_precision": 0.9985,
+      "leakage": 0.0051,
+      "detection_recall": 0.9949
+    },
+    {
+      "threshold": 0.8,
+      "strict_f1": 0.9945,
+      "char_recall": 0.9933,
+      "char_precision": 0.9987,
+      "leakage": 0.0067,
+      "detection_recall": 0.9934
+    },
+    {
+      "threshold": 0.9,
+      "strict_f1": 0.9938,
+      "char_recall": 0.9908,
+      "char_precision": 0.9989,
+      "leakage": 0.0092,
+      "detection_recall": 0.9908
+    }
+  ],
+  "per_tool": {
+    "encoder-muril": {
+      "tool": "encoder-muril",
+      "docs": 3982,
+      "seconds": 0.2,
+      "docs_per_sec": 25682.23,
+      "strict": {
+        "precision": 0.9907,
+        "recall": 0.9946,
+        "f1": 0.9926
+      },
+      "relaxed": {
+        "precision": 0.9927,
+        "recall": 0.9966,
+        "f1": 0.9946
+      },
+      "redaction": {
+        "char_precision": 0.9974,
+        "char_recall": 0.9975,
+        "char_f1": 0.9974,
+        "leakage": 0.0025,
+        "entity_detection_recall": 0.9977
+      },
+      "per_label": {
+        "AADHAAR_NUMBER": {
+          "precision": 0.9894,
+          "recall": 0.9982,
+          "f1": 0.9938,
+          "support": 563
+        },
+        "ABHA_ADDRESS": {
+          "precision": 0.9827,
+          "recall": 1.0,
+          "f1": 0.9913,
+          "support": 341
+        },
+        "ABHA_ID": {
+          "precision": 0.9959,
+          "recall": 1.0,
+          "f1": 0.9979,
+          "support": 973
+        },
+        "ADMISSION_NUMBER": {
+          "precision": 0.9536,
+          "recall": 0.9836,
+          "f1": 0.9684,
+          "support": 669
+        },
+        "AGE": {
+          "precision": 0.9946,
+          "recall": 0.9974,
+          "f1": 0.996,
+          "support": 3867
+        },
+        "APPOINTMENT_ID": {
+          "precision": 0.992,
+          "recall": 0.992,
+          "f1": 0.992,
+          "support": 622
+        },
+        "ASHA_WORKER_NAME": {
+          "precision": 0.9696,
+          "recall": 0.9775,
+          "f1": 0.9735,
+          "support": 621
+        },
+        "BANK_ACCOUNT_NUMBER": {
+          "precision": 0.9968,
+          "recall": 1.0,
+          "f1": 0.9984,
+          "support": 313
+        },
+        "BANK_ROUTING_NUMBER": {
+          "precision": 0.9375,
+          "recall": 1.0,
+          "f1": 0.9677,
+          "support": 15
+        },
+        "BED_NUMBER": {
+          "precision": 0.9837,
+          "recall": 0.9805,
+          "f1": 0.9821,
+          "support": 925
+        },
+        "BPL_RATION_CARD": {
+          "precision": 0.9916,
+          "recall": 0.9899,
+          "f1": 0.9907,
+          "support": 594
+        },
+        "CASTE": {
+          "precision": 0.9844,
+          "recall": 0.9906,
+          "f1": 0.9875,
+          "support": 319
+        },
+        "CVV": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "DISTRICT": {
+          "precision": 0.9831,
+          "recall": 0.9887,
+          "f1": 0.9859,
+          "support": 3644
+        },
+        "DOB": {
+          "precision": 0.994,
+          "recall": 0.997,
+          "f1": 0.9955,
+          "support": 661
+        },
+        "DOCTOR_NAME": {
+          "precision": 0.9903,
+          "recall": 0.9933,
+          "f1": 0.9918,
+          "support": 4203
+        },
+        "DRIVING_LICENCE": {
+          "precision": 0.9868,
+          "recall": 0.9967,
+          "f1": 0.9917,
+          "support": 299
+        },
+        "EMAIL_ADDRESS": {
+          "precision": 1.0,
+          "recall": 0.9969,
+          "f1": 0.9984,
+          "support": 638
+        },
+        "EMPLOYEE_ID": {
+          "precision": 0.9908,
+          "recall": 1.0,
+          "f1": 0.9954,
+          "support": 322
+        },
+        "ENCOUNTER_ID": {
+          "precision": 0.9754,
+          "recall": 0.99,
+          "f1": 0.9827,
+          "support": 802
+        },
+        "GENDER": {
+          "precision": 0.9979,
+          "recall": 0.9995,
+          "f1": 0.9987,
+          "support": 3785
+        },
+        "HOSPITAL_ID": {
+          "precision": 0.9985,
+          "recall": 0.9997,
+          "f1": 0.9991,
+          "support": 3992
+        },
+        "HOSPITAL_NAME": {
+          "precision": 0.9896,
+          "recall": 0.9941,
+          "f1": 0.9918,
+          "support": 4382
+        },
+        "IFSC_CODE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 309
+        },
+        "IMEI_NUMBER": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 331
+        },
+        "INSURANCE_POLICY_NUMBER": {
+          "precision": 0.9827,
+          "recall": 0.9965,
+          "f1": 0.9896,
+          "support": 571
+        },
+        "IP_ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 331
+        },
+        "MAC_ADDRESS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 331
+        },
+        "MRN": {
+          "precision": 0.9985,
+          "recall": 0.9998,
+          "f1": 0.9991,
+          "support": 4066
+        },
+        "OCCUPATION": {
+          "precision": 0.9783,
+          "recall": 0.9847,
+          "f1": 0.9815,
+          "support": 1835
+        },
+        "PAN_NUMBER": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 555
+        },
+        "PASSPORT_NUMBER": {
+          "precision": 0.9899,
+          "recall": 1.0,
+          "f1": 0.9949,
+          "support": 294
+        },
+        "PATIENT_ID": {
+          "precision": 0.9863,
+          "recall": 0.9975,
+          "f1": 0.9919,
+          "support": 796
+        },
+        "PATIENT_NAME": {
+          "precision": 0.9953,
+          "recall": 0.9956,
+          "f1": 0.9954,
+          "support": 4503
+        },
+        "PHONE_NUMBER": {
+          "precision": 0.9993,
+          "recall": 1.0,
+          "f1": 0.9996,
+          "support": 4076
+        },
+        "PIN": {
+          "precision": 0.75,
+          "recall": 0.5455,
+          "f1": 0.6316,
+          "support": 11
+        },
+        "PIN_CODE": {
+          "precision": 0.9712,
+          "recall": 0.9967,
+          "f1": 0.9838,
+          "support": 305
+        },
+        "REFERRAL_ID": {
+          "precision": 0.9877,
+          "recall": 0.9877,
+          "f1": 0.9877,
+          "support": 324
+        },
+        "RELATIVE_NAME": {
+          "precision": 0.9848,
+          "recall": 0.9893,
+          "f1": 0.987,
+          "support": 1770
+        },
+        "RELIGION": {
+          "precision": 0.9884,
+          "recall": 0.9846,
+          "f1": 0.9865,
+          "support": 260
+        },
+        "RESIDENTIAL_ADDRESS": {
+          "precision": 0.9538,
+          "recall": 0.9718,
+          "f1": 0.9627,
+          "support": 638
+        },
+        "STUDENT_ID": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "TAX_ID": {
+          "precision": 1.0,
+          "recall": 0.996,
+          "f1": 0.998,
+          "support": 248
+        },
+        "TELEPHONE_LANDLINE": {
+          "precision": 0.9879,
+          "recall": 1.0,
+          "f1": 0.9939,
+          "support": 244
+        },
+        "URL": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 332
+        },
+        "VEHICLE_REGISTRATION": {
+          "precision": 0.993,
+          "recall": 0.9988,
+          "f1": 0.9959,
+          "support": 849
+        },
+        "VILLAGE": {
+          "precision": 0.9791,
+          "recall": 0.9875,
+          "f1": 0.9833,
+          "support": 1993
+        },
+        "VOTER_ID": {
+          "precision": 0.9863,
+          "recall": 0.9948,
+          "f1": 0.9905,
+          "support": 579
+        },
+        "WARD_NUMBER": {
+          "precision": 0.9899,
+          "recall": 0.9944,
+          "f1": 0.9921,
+          "support": 886
+        }
+      }
+    }
+  },
+  "per_language": [
+    {
+      "lang": "en",
+      "docs": 182,
+      "gold_spans": 2596,
+      "strict_f1": 0.9852,
+      "char_recall": 0.9879,
+      "leakage": 0.0121
+    },
+    {
+      "lang": "kok",
+      "docs": 181,
+      "gold_spans": 2680,
+      "strict_f1": 0.9963,
+      "char_recall": 0.999,
+      "leakage": 0.001
+    },
+    {
+      "lang": "mr",
+      "docs": 181,
+      "gold_spans": 2608,
+      "strict_f1": 0.9919,
+      "char_recall": 0.9942,
+      "leakage": 0.0058
+    },
+    {
+      "lang": "mai",
+      "docs": 180,
+      "gold_spans": 2633,
+      "strict_f1": 0.9977,
+      "char_recall": 1.0,
+      "leakage": 0.0
+    },
+    {
+      "lang": "or",
+      "docs": 180,
+      "gold_spans": 2615,
+      "strict_f1": 0.9981,
+      "char_recall": 0.9997,
+      "leakage": 0.0003
+    },
+    {
+      "lang": "te",
+      "docs": 180,
+      "gold_spans": 2569,
+      "strict_f1": 0.9963,
+      "char_recall": 0.9998,
+      "leakage": 0.0002
+    },
+    {
+      "lang": "gu",
+      "docs": 179,
+      "gold_spans": 2539,
+      "strict_f1": 0.9963,
+      "char_recall": 0.9975,
+      "leakage": 0.0025
+    },
+    {
+      "lang": "as",
+      "docs": 178,
+      "gold_spans": 2528,
+      "strict_f1": 0.9943,
+      "char_recall": 0.9988,
+      "leakage": 0.0012
+    },
+    {
+      "lang": "hi",
+      "docs": 178,
+      "gold_spans": 2590,
+      "strict_f1": 0.9948,
+      "char_recall": 0.9982,
+      "leakage": 0.0018
+    },
+    {
+      "lang": "kn",
+      "docs": 178,
+      "gold_spans": 2535,
+      "strict_f1": 0.9963,
+      "char_recall": 0.9995,
+      "leakage": 0.0005
+    },
+    {
+      "lang": "ne",
+      "docs": 178,
+      "gold_spans": 2606,
+      "strict_f1": 0.9946,
+      "char_recall": 0.9991,
+      "leakage": 0.0009
+    },
+    {
+      "lang": "bn",
+      "docs": 177,
+      "gold_spans": 2524,
+      "strict_f1": 0.9962,
+      "char_recall": 0.9981,
+      "leakage": 0.0019
+    },
+    {
+      "lang": "ur",
+      "docs": 176,
+      "gold_spans": 2542,
+      "strict_f1": 0.9957,
+      "char_recall": 0.9987,
+      "leakage": 0.0013
+    },
+    {
+      "lang": "doi",
+      "docs": 174,
+      "gold_spans": 2556,
+      "strict_f1": 0.9938,
+      "char_recall": 0.9973,
+      "leakage": 0.0027
+    },
+    {
+      "lang": "ml",
+      "docs": 174,
+      "gold_spans": 2403,
+      "strict_f1": 0.9946,
+      "char_recall": 0.9982,
+      "leakage": 0.0018
+    },
+    {
+      "lang": "pa",
+      "docs": 169,
+      "gold_spans": 2449,
+      "strict_f1": 0.9951,
+      "char_recall": 0.9985,
+      "leakage": 0.0015
+    },
+    {
+      "lang": "sd",
+      "docs": 168,
+      "gold_spans": 2529,
+      "strict_f1": 0.9917,
+      "char_recall": 0.997,
+      "leakage": 0.003
+    },
+    {
+      "lang": "ks",
+      "docs": 166,
+      "gold_spans": 2543,
+      "strict_f1": 0.992,
+      "char_recall": 0.9964,
+      "leakage": 0.0036
+    },
+    {
+      "lang": "ta",
+      "docs": 166,
+      "gold_spans": 2436,
+      "strict_f1": 0.9926,
+      "char_recall": 0.9952,
+      "leakage": 0.0048
+    },
+    {
+      "lang": "brx",
+      "docs": 164,
+      "gold_spans": 2992,
+      "strict_f1": 0.9928,
+      "char_recall": 0.999,
+      "leakage": 0.001
+    },
+    {
+      "lang": "sa",
+      "docs": 163,
+      "gold_spans": 2358,
+      "strict_f1": 0.992,
+      "char_recall": 0.9978,
+      "leakage": 0.0022
+    },
+    {
+      "lang": "mni",
+      "docs": 158,
+      "gold_spans": 2555,
+      "strict_f1": 0.9813,
+      "char_recall": 0.991,
+      "leakage": 0.009
+    },
+    {
+      "lang": "sat",
+      "docs": 152,
+      "gold_spans": 2602,
+      "strict_f1": 0.9872,
+      "char_recall": 0.9937,
+      "leakage": 0.0063
+    }
+  ],
+  "leakage_ci": [
+    {
+      "tool": "encoder-muril",
+      "leakage": 0.0028379586332328843,
+      "ci_low": 0.002309588416844477,
+      "ci_high": 0.0034288904468853243
+    }
+  ],
+  "per_language_all": {
+    "en": {
+      "encoder-muril": 0.0121
+    },
+    "kok": {
+      "encoder-muril": 0.001
+    },
+    "mr": {
+      "encoder-muril": 0.0058
+    },
+    "mai": {
+      "encoder-muril": 0.0
+    },
+    "or": {
+      "encoder-muril": 0.0003
+    },
+    "te": {
+      "encoder-muril": 0.0002
+    },
+    "gu": {
+      "encoder-muril": 0.0025
+    },
+    "as": {
+      "encoder-muril": 0.0012
+    },
+    "hi": {
+      "encoder-muril": 0.0018
+    },
+    "kn": {
+      "encoder-muril": 0.0005
+    },
+    "ne": {
+      "encoder-muril": 0.0009
+    },
+    "bn": {
+      "encoder-muril": 0.0019
+    },
+    "ur": {
+      "encoder-muril": 0.0013
+    },
+    "doi": {
+      "encoder-muril": 0.0027
+    },
+    "ml": {
+      "encoder-muril": 0.0018
+    },
+    "pa": {
+      "encoder-muril": 0.0015
+    },
+    "sd": {
+      "encoder-muril": 0.003
+    },
+    "ks": {
+      "encoder-muril": 0.0036
+    },
+    "ta": {
+      "encoder-muril": 0.0048
+    },
+    "brx": {
+      "encoder-muril": 0.001
+    },
+    "sa": {
+      "encoder-muril": 0.0022
+    },
+    "mni": {
+      "encoder-muril": 0.009
+    },
+    "sat": {
+      "encoder-muril": 0.0063
+    }
+  }
+}

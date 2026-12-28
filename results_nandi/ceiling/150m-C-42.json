@@ -1,0 +1,279 @@
+{
+  "model": "models/nandi-exp-150m-C-42/final",
+  "meta": {
+    "base_model": "models/NandiBERT-150M",
+    "max_len": 256,
+    "stride": 0,
+    "head_norm": false,
+    "mlm_head": true,
+    "trained_on": "naamapadam",
+    "langs": [
+      "hi",
+      "ta",
+      "or",
+      "as",
+      "bn",
+      "ml",
+      "mr",
+      "pa",
+      "te",
+      "kn",
+      "gu"
+    ],
+    "per_lang": 10000
+  },
+  "pooled": {
+    "counts": {
+      "gold": 2726,
+      "pred": 2663,
+      "strict": 2254,
+      "over_p": 2444,
+      "over_g": 2464,
+      "any": 2519
+    },
+    "detection_recall": 0.9240645634629494,
+    "strict": {
+      "precision": 0.8464138190011266,
+      "recall": 0.8268525311812179,
+      "f1": 0.836518834663203
+    },
+    "overlap": {
+      "precision": 0.917761922643635,
+      "recall": 0.9038884812912693,
+      "f1": 0.9107723728476217
+    }
+  },
+  "per_lang": {
+    "hi": {
+      "counts": {
+        "gold": 341,
+        "pred": 368,
+        "strict": 316,
+        "over_p": 330,
+        "over_g": 330,
+        "any": 332
+      },
+      "detection_recall": 0.9736070381231672,
+      "strict": {
+        "precision": 0.8586956521739131,
+        "recall": 0.9266862170087976,
+        "f1": 0.8913963328631876
+      },
+      "overlap": {
+        "precision": 0.8967391304347826,
+        "recall": 0.967741935483871,
+        "f1": 0.930888575458392
+      }
+    },
+    "ta": {
+      "counts": {
+        "gold": 265,
+        "pred": 251,
+        "strict": 207,
+        "over_p": 234,
+        "over_g": 234,
+        "any": 246
+      },
+      "detection_recall": 0.9283018867924528,
+      "strict": {
+        "precision": 0.8247011952191236,
+        "recall": 0.7811320754716982,
+        "f1": 0.8023255813953488
+      },
+      "overlap": {
+        "precision": 0.9322709163346613,
+        "recall": 0.8830188679245283,
+        "f1": 0.9069767441860466
+      }
+    },
+    "or": {
+      "counts": {
+        "gold": 163,
+        "pred": 74,
+        "strict": 24,
+        "over_p": 56,
+        "over_g": 57,
+        "any": 73
+      },
+      "detection_recall": 0.44785276073619634,
+      "strict": {
+        "precision": 0.32432432432432434,
+        "recall": 0.147239263803681,
+        "f1": 0.20253164556962025
+      },
+      "overlap": {
+        "precision": 0.7567567567567568,
+        "recall": 0.3496932515337423,
+        "f1": 0.4783455717068785
+      }
+    },
+    "as": {
+      "counts": {
+        "gold": 6,
+        "pred": 5,
+        "strict": 4,
+        "over_p": 5,
+        "over_g": 5,
+        "any": 5
+      },
+      "detection_recall": 0.8333333333333334,
+      "strict": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1": 0.7272727272727272
+      },
+      "overlap": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      }
+    },
+    "bn": {
+      "counts": {
+        "gold": 315,
+        "pred": 313,
+        "strict": 262,
+        "over_p": 285,
+        "over_g": 290,
+        "any": 296
+      },
+      "detection_recall": 0.9396825396825397,
+      "strict": {
+        "precision": 0.8370607028753994,
+        "recall": 0.8317460317460318,
+        "f1": 0.8343949044585987
+      },
+      "overlap": {
+        "precision": 0.9105431309904153,
+        "recall": 0.9206349206349206,
+        "f1": 0.9155612174250186
+      }
+    },
+    "ml": {
+      "counts": {
+        "gold": 345,
+        "pred": 358,
+        "strict": 313,
+        "over_p": 332,
+        "over_g": 334,
+        "any": 336
+      },
+      "detection_recall": 0.9739130434782609,
+      "strict": {
+        "precision": 0.8743016759776536,
+        "recall": 0.9072463768115943,
+        "f1": 0.8904694167852062
+      },
+      "overlap": {
+        "precision": 0.9273743016759777,
+        "recall": 0.9681159420289855,
+        "f1": 0.9473072717331876
+      }
+    },
+    "mr": {
+      "counts": {
+        "gold": 269,
+        "pred": 260,
+        "strict": 240,
+        "over_p": 248,
+        "over_g": 253,
+        "any": 256
+      },
+      "detection_recall": 0.9516728624535316,
+      "strict": {
+        "precision": 0.9230769230769231,
+        "recall": 0.8921933085501859,
+        "f1": 0.9073724007561437
+      },
+      "overlap": {
+        "precision": 0.9538461538461539,
+        "recall": 0.9405204460966543,
+        "f1": 0.9471364308788456
+      }
+    },
+    "pa": {
+      "counts": {
+        "gold": 223,
+        "pred": 241,
+        "strict": 193,
+        "over_p": 210,
+        "over_g": 211,
+        "any": 214
+      },
+      "detection_recall": 0.9596412556053812,
+      "strict": {
+        "precision": 0.8008298755186722,
+        "recall": 0.8654708520179372,
+        "f1": 0.831896551724138
+      },
+      "overlap": {
+        "precision": 0.8713692946058091,
+        "recall": 0.9461883408071748,
+        "f1": 0.9072388693809442
+      }
+    },
+    "te": {
+      "counts": {
+        "gold": 285,
+        "pred": 278,
+        "strict": 247,
+        "over_p": 260,
+        "over_g": 264,
+        "any": 271
+      },
+      "detection_recall": 0.9508771929824561,
+      "strict": {
+        "precision": 0.8884892086330936,
+        "recall": 0.8666666666666667,
+        "f1": 0.8774422735346359
+      },
+      "overlap": {
+        "precision": 0.935251798561151,
+        "recall": 0.9263157894736842,
+        "f1": 0.9307623464323488
+      }
+    },
+    "kn": {
+      "counts": {
+        "gold": 242,
+        "pred": 238,
+        "strict": 207,
+        "over_p": 224,
+        "over_g": 225,
+        "any": 227
+      },
+      "detection_recall": 0.9380165289256198,
+      "strict": {
+        "precision": 0.8697478991596639,
+        "recall": 0.8553719008264463,
+        "f1": 0.8625000000000002
+      },
+      "overlap": {
+        "precision": 0.9411764705882353,
+        "recall": 0.9297520661157025,
+        "f1": 0.9354293880732752
+      }
+    },
+    "gu": {
+      "counts": {
+        "gold": 272,
+        "pred": 277,
+        "strict": 241,
+        "over_p": 260,
+        "over_g": 261,
+        "any": 263
+      },
+      "detection_recall": 0.9669117647058824,
+      "strict": {
+        "precision": 0.8700361010830325,
+        "recall": 0.8860294117647058,
+        "f1": 0.877959927140255
+      },
+      "overlap": {
+        "precision": 0.9386281588447654,
+        "recall": 0.9595588235294118,
+        "f1": 0.9489780935133587
+      }
+    }
+  }
+}

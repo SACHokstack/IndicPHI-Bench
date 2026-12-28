@@ -1,0 +1,213 @@
+{
+  "encoder-muril": {
+    "hi": {
+      "tool": "encoder-muril",
+      "char_recall": 0.08405612244897959,
+      "ORG": {
+        "support": 232,
+        "detect_any": 0.017241379310344827,
+        "group_recall": 0.017241379310344827
+      },
+      "PER": {
+        "support": 248,
+        "detect_any": 0.3064516129032258,
+        "group_recall": 0.3024193548387097
+      },
+      "LOC": {
+        "support": 273,
+        "detect_any": 0.018315018315018316,
+        "group_recall": 0.018315018315018316
+      }
+    },
+    "ta": {
+      "tool": "encoder-muril",
+      "char_recall": 0.10539028731248411,
+      "LOC": {
+        "support": 177,
+        "detect_any": 0.11864406779661017,
+        "group_recall": 0.0903954802259887
+      },
+      "PER": {
+        "support": 227,
+        "detect_any": 0.29955947136563876,
+        "group_recall": 0.29515418502202645
+      },
+      "ORG": {
+        "support": 160,
+        "detect_any": 0.05,
+        "group_recall": 0.04375
+      }
+    },
+    "or": {
+      "tool": "encoder-muril",
+      "char_recall": 0.05581925194607936,
+      "LOC": {
+        "support": 141,
+        "detect_any": 0.02127659574468085,
+        "group_recall": 0.0
+      },
+      "ORG": {
+        "support": 95,
+        "detect_any": 0.042105263157894736,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 201,
+        "detect_any": 0.18407960199004975,
+        "group_recall": 0.18407960199004975
+      }
+    },
+    "as": {
+      "tool": "encoder-muril",
+      "char_recall": 0.13253012048192772,
+      "ORG": {
+        "support": 11,
+        "detect_any": 0.09090909090909091,
+        "group_recall": 0.09090909090909091
+      },
+      "LOC": {
+        "support": 7,
+        "detect_any": 0.14285714285714285,
+        "group_recall": 0.0
+      },
+      "PER": {
+        "support": 6,
+        "detect_any": 0.3333333333333333,
+        "group_recall": 0.3333333333333333
+      }
+    },
+    "bn": {
+      "tool": "encoder-muril",
+      "char_recall": 0.07369758576874205,
+      "PER": {
+        "support": 317,
+        "detect_any": 0.13249211356466878,
+        "group_recall": 0.13249211356466878
+      },
+      "ORG": {
+        "support": 136,
+        "detect_any": 0.058823529411764705,
+        "group_recall": 0.058823529411764705
+      },
+      "LOC": {
+        "support": 246,
+        "detect_any": 0.036585365853658534,
+        "group_recall": 0.012195121951219513
+      }
+    },
+    "ml": {
+      "tool": "encoder-muril",
+      "char_recall": 0.09038776624795195,
+      "ORG": {
+        "support": 128,
+        "detect_any": 0.0390625,
+        "group_recall": 0.03125
+      },
+      "PER": {
+        "support": 311,
+        "detect_any": 0.24437299035369775,
+        "group_recall": 0.24115755627009647
+      },
+      "LOC": {
+        "support": 186,
+        "detect_any": 0.016129032258064516,
+        "group_recall": 0.005376344086021506
+      }
+    },
+    "mr": {
+      "tool": "encoder-muril",
+      "char_recall": 0.10595611285266458,
+      "ORG": {
+        "support": 144,
+        "detect_any": 0.041666666666666664,
+        "group_recall": 0.041666666666666664
+      },
+      "LOC": {
+        "support": 222,
+        "detect_any": 0.08108108108108109,
+        "group_recall": 0.07657657657657657
+      },
+      "PER": {
+        "support": 252,
+        "detect_any": 0.30952380952380953,
+        "group_recall": 0.30952380952380953
+      }
+    },
+    "pa": {
+      "tool": "encoder-muril",
+      "char_recall": 0.137116672541417,
+      "PER": {
+        "support": 223,
+        "detect_any": 0.3632286995515695,
+        "group_recall": 0.35874439461883406
+      },
+      "LOC": {
+        "support": 195,
+        "detect_any": 0.08717948717948718,
+        "group_recall": 0.07692307692307693
+      },
+      "ORG": {
+        "support": 146,
+        "detect_any": 0.04794520547945205,
+        "group_recall": 0.0410958904109589
+      }
+    },
+    "te": {
+      "tool": "encoder-muril",
+      "char_recall": 0.10188276138336226,
+      "PER": {
+        "support": 300,
+        "detect_any": 0.3,
+        "group_recall": 0.2966666666666667
+      },
+      "LOC": {
+        "support": 205,
+        "detect_any": 0.04878048780487805,
+        "group_recall": 0.03902439024390244
+      },
+      "ORG": {
+        "support": 130,
+        "detect_any": 0.046153846153846156,
+        "group_recall": 0.038461538461538464
+      }
+    },
+    "kn": {
+      "tool": "encoder-muril",
+      "char_recall": 0.13048717507316235,
+      "PER": {
+        "support": 238,
+        "detect_any": 0.31932773109243695,
+        "group_recall": 0.31512605042016806
+      },
+      "ORG": {
+        "support": 99,
+        "detect_any": 0.050505050505050504,
+        "group_recall": 0.020202020202020204
+      },
+      "LOC": {
+        "support": 178,
+        "detect_any": 0.0449438202247191,
+        "group_recall": 0.016853932584269662
+      }
+    },
+    "gu": {
+      "tool": "encoder-muril",
+      "char_recall": 0.11062371487320083,
+      "PER": {
+        "support": 241,
+        "detect_any": 0.4024896265560166,
+        "group_recall": 0.4024896265560166
+      },
+      "ORG": {
+        "support": 178,
+        "detect_any": 0.0,
+        "group_recall": 0.0
+      },
+      "LOC": {
+        "support": 253,
+        "detect_any": 0.03557312252964427,
+        "group_recall": 0.023715415019762844
+      }
+    }
+  }
+}

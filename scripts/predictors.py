@@ -189,7 +189,8 @@ class EncoderPredictor:
 
         self.tokenizer = AutoTokenizer.from_pretrained(model_dir, trust_remote_code=True)
         self.model = EncoderForTokenClassification(
-            base, len(self.bio), head_norm=meta.get("head_norm", False)
+            base, len(self.bio), head_norm=meta.get("head_norm", False),
+            mlm_head=meta.get("mlm_head", False),
         )
         state = torch.load(model_dir / "model.pt", map_location="cpu")
         self.model.load_state_dict(state)

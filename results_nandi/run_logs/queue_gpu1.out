@@ -1,0 +1,31 @@
+[12-25 23:28:48] gpu1 worker started (pid 37231)
+[12-25 23:28:48] gpu1 450m-A-42 train: start
+[12-26 03:46:07] gpu1 450m-A-42 train: ok in 15439s
+[12-26 03:46:07] gpu1 450m-A-42 real: start
+[12-26 03:47:00] gpu1 450m-A-42 real: ok in 53s
+[12-26 03:47:00] gpu1 450m-A-42 synth: start
+[12-26 03:56:05] gpu1 450m-A-42 synth: ok in 545s
+[12-26 03:56:05] gpu1 450m-B-42 train: start
+[12-26 08:15:29] gpu1 450m-B-42 train: ok in 15564s
+[12-26 08:15:29] gpu1 450m-B-42 real: start
+[12-26 08:16:23] gpu1 450m-B-42 real: ok in 54s
+[12-26 08:16:23] gpu1 450m-B-42 synth: start
+[12-26 08:25:33] gpu1 450m-B-42 synth: ok in 550s
+[12-26 08:25:33] gpu1 450m-A-1 train: start
+[12-26 12:44:08] gpu1 450m-A-1 train: ok in 15515s
+[12-26 12:44:08] gpu1 450m-A-1 real: start
+[12-26 12:45:01] gpu1 450m-A-1 real: ok in 53s
+[12-26 12:45:01] gpu1 450m-B-1 train: start
+[12-26 17:04:07] gpu1 450m-B-1 train: ok in 15546s
+[12-26 17:04:07] gpu1 450m-B-1 real: start
+[12-26 17:05:00] gpu1 450m-B-1 real: ok in 53s
+[12-26 17:05:00] gpu1 450m-A-2 train: start
+[12-26 21:24:46] gpu1 450m-A-2 train: ok in 15586s
+[12-26 21:24:46] gpu1 450m-A-2 real: start
+[12-26 21:25:39] gpu1 450m-A-2 real: ok in 53s
+[12-26 21:25:39] gpu1 450m-B-2 train: start
+[12-27 01:44:13] gpu1 450m-B-2 train: ok in 15514s
+[12-27 01:44:13] gpu1 450m-B-2 real: start
+[12-27 01:45:07] gpu1 450m-B-2 real: ok in 54s
+[12-27 01:45:07] gpu1 second pass over anything unfinished
+[12-27 01:45:07] gpu1 worker finished: 17 of 17 jobs done

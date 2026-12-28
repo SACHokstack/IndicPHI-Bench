@@ -1,0 +1,211 @@
+[12-25 23:27:31] gpu0 worker started (pid 36532)
+[12-25 23:27:32] gpu0 muril-A-42 train: start
+[12-25 23:58:19] gpu0 muril-A-42 train: ok in 1847s
+[12-25 23:58:19] gpu0 muril-A-42 real: start
+[12-25 23:58:34] gpu0 muril-A-42 real: ok in 15s
+[12-25 23:58:34] gpu0 muril-A-42 synth: start
+[12-26 00:00:00] gpu0 muril-A-42 synth: ok in 86s
+[12-26 00:00:00] gpu0 muril-A-1 train: start
+[12-26 00:30:46] gpu0 muril-A-1 train: ok in 1846s
+[12-26 00:30:46] gpu0 muril-A-1 real: start
+[12-26 00:31:01] gpu0 muril-A-1 real: ok in 15s
+[12-26 00:31:01] gpu0 muril-A-2 train: start
+[12-26 01:01:47] gpu0 muril-A-2 train: ok in 1846s
+[12-26 01:01:47] gpu0 muril-A-2 real: start
+[12-26 01:02:01] gpu0 muril-A-2 real: ok in 14s
+[12-26 01:02:01] gpu0 150m-A-42 train: start
+[12-26 02:49:50] gpu0 150m-A-42 train: ok in 6469s
+[12-26 02:49:50] gpu0 150m-A-42 real: start
+[12-26 02:50:36] gpu0 150m-A-42 real: ok in 46s
+[12-26 02:50:36] gpu0 150m-A-42 synth: start
+[12-26 02:54:56] gpu0 150m-A-42 synth: ok in 260s
+[12-26 02:54:56] gpu0 150m-B-42 train: start
+[12-26 04:42:57] gpu0 150m-B-42 train: ok in 6481s
+[12-26 04:42:57] gpu0 150m-B-42 real: start
+[12-26 04:43:43] gpu0 150m-B-42 real: ok in 46s
+[12-26 04:43:43] gpu0 150m-B-42 synth: start
+[12-26 04:48:03] gpu0 150m-B-42 synth: ok in 260s
+[12-26 04:48:03] gpu0 150m-A-1 train: start
+[12-26 06:35:58] gpu0 150m-A-1 train: ok in 6475s
+[12-26 06:35:58] gpu0 150m-A-1 real: start
+[12-26 06:36:44] gpu0 150m-A-1 real: ok in 46s
+[12-26 06:36:44] gpu0 150m-B-1 train: start
+[12-26 08:24:59] gpu0 150m-B-1 train: ok in 6495s
+[12-26 08:24:59] gpu0 150m-B-1 real: start
+[12-26 08:25:46] gpu0 150m-B-1 real: ok in 47s
+[12-26 08:25:46] gpu0 150m-A-2 train: start
+[12-26 10:13:30] gpu0 150m-A-2 train: ok in 6464s
+[12-26 10:13:30] gpu0 150m-A-2 real: start
+[12-26 10:14:16] gpu0 150m-A-2 real: ok in 46s
+[12-26 10:14:16] gpu0 150m-B-2 train: start
+[12-26 12:02:42] gpu0 150m-B-2 train: ok in 6506s
+[12-26 12:02:42] gpu0 150m-B-2 real: start
+[12-26 12:03:29] gpu0 150m-B-2 real: ok in 47s
+[12-26 12:03:29] gpu0 150m-C-42 train: start
+[12-26 12:36:18] gpu0 150m-C-42 train: ok in 1969s
+[12-26 12:36:18] gpu0 150m-C-42 score: start
+[12-26 12:37:19] gpu0 150m-C-42 score: ok in 61s
+[12-26 12:37:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:38:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:39:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:40:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:41:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:42:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:43:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:44:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:45:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:46:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:47:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:48:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:49:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:50:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:51:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:52:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:53:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:54:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:55:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:56:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:57:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:58:19] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 12:59:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:00:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:01:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:02:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:03:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:04:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:05:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:06:20] gpu0 450m-C-42 waiting: 8508 MiB free, want 9500
+[12-26 13:07:20] gpu0 450m-C-42 train: start
+[12-26 14:30:23] gpu0 450m-C-42 train: ok in 4983s
+[12-26 14:30:23] gpu0 450m-C-42 score: start
+[12-26 14:31:30] gpu0 450m-C-42 score: ok in 67s
+[12-26 14:31:30] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:32:30] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:33:30] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:34:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:35:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:36:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:37:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:38:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:39:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:40:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:41:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:42:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:43:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:44:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:45:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:46:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:47:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:48:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:49:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:50:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:51:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:52:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:53:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:54:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:55:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:56:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:57:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:58:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 14:59:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:00:31] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:01:31] gpu0 450m-B-2 train: start
+[12-26 15:02:08] gpu0 450m-B-2 train: FAILED rc=1, see logs/nandi/450m-B-2.train.log
+[12-26 15:02:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:03:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:04:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:05:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:06:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:07:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:08:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:09:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:10:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:11:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:12:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:13:08] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:14:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:15:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:16:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:17:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:18:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:19:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:20:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:21:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:22:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:23:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:24:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:25:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:26:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:27:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:28:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:29:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:30:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:31:09] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 15:32:09] gpu0 450m-A-2 train: start
+[12-26 15:32:45] gpu0 450m-A-2 train: FAILED rc=1, see logs/nandi/450m-A-2.train.log
+[12-26 15:32:45] gpu0 second pass over anything unfinished
+[12-26 15:32:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:33:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:34:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:35:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:36:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:37:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:38:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:39:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:40:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:41:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:42:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:43:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:44:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:45:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:46:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:47:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:48:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:49:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:50:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:51:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:52:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:53:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:54:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:55:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:56:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:57:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:58:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 15:59:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 16:00:46] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 16:01:47] gpu0 450m-B-2 waiting: 8508 MiB free, want 9500
+[12-26 16:02:47] gpu0 450m-B-2 train: start
+[12-26 16:03:23] gpu0 450m-B-2 train: FAILED rc=1, see logs/nandi/450m-B-2.train.log
+[12-26 16:03:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:04:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:05:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:06:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:07:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:08:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:09:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:10:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:11:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:12:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:13:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:14:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:15:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:16:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:17:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:18:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:19:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:20:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:21:23] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:22:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:23:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:24:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:25:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:26:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:27:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:28:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:29:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:30:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:31:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:32:24] gpu0 450m-A-2 waiting: 8508 MiB free, want 9500
+[12-26 16:33:24] gpu0 450m-A-2 train: start
+[12-26 16:34:00] gpu0 450m-A-2 train: FAILED rc=1, see logs/nandi/450m-A-2.train.log
+[12-26 16:34:01] gpu0 worker finished: 14 of 17 jobs done

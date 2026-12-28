@@ -1,0 +1,278 @@
+{
+  "model": "models/ceiling-muril-naamapadam/final",
+  "meta": {
+    "base_model": "google/muril-base-cased",
+    "max_len": 256,
+    "stride": 0,
+    "head_norm": true,
+    "trained_on": "naamapadam",
+    "langs": [
+      "hi",
+      "ta",
+      "or",
+      "as",
+      "bn",
+      "ml",
+      "mr",
+      "pa",
+      "te",
+      "kn",
+      "gu"
+    ],
+    "per_lang": 10000
+  },
+  "pooled": {
+    "counts": {
+      "gold": 2726,
+      "pred": 2740,
+      "strict": 2314,
+      "over_p": 2502,
+      "over_g": 2502,
+      "any": 2544
+    },
+    "detection_recall": 0.9332355099046221,
+    "strict": {
+      "precision": 0.8445255474452554,
+      "recall": 0.8488628026412326,
+      "f1": 0.8466886205634834
+    },
+    "overlap": {
+      "precision": 0.9131386861313868,
+      "recall": 0.9178283198826119,
+      "f1": 0.9154774972557629
+    }
+  },
+  "per_lang": {
+    "hi": {
+      "counts": {
+        "gold": 341,
+        "pred": 364,
+        "strict": 316,
+        "over_p": 332,
+        "over_g": 331,
+        "any": 333
+      },
+      "detection_recall": 0.9765395894428153,
+      "strict": {
+        "precision": 0.8681318681318682,
+        "recall": 0.9266862170087976,
+        "f1": 0.8964539007092198
+      },
+      "overlap": {
+        "precision": 0.9120879120879121,
+        "recall": 0.9706744868035191,
+        "f1": 0.9404696699986308
+      }
+    },
+    "ta": {
+      "counts": {
+        "gold": 265,
+        "pred": 264,
+        "strict": 229,
+        "over_p": 247,
+        "over_g": 249,
+        "any": 256
+      },
+      "detection_recall": 0.9660377358490566,
+      "strict": {
+        "precision": 0.8674242424242424,
+        "recall": 0.8641509433962264,
+        "f1": 0.8657844990548205
+      },
+      "overlap": {
+        "precision": 0.9356060606060606,
+        "recall": 0.939622641509434,
+        "f1": 0.9376100494698569
+      }
+    },
+    "or": {
+      "counts": {
+        "gold": 163,
+        "pred": 110,
+        "strict": 31,
+        "over_p": 72,
+        "over_g": 62,
+        "any": 70
+      },
+      "detection_recall": 0.4294478527607362,
+      "strict": {
+        "precision": 0.2818181818181818,
+        "recall": 0.1901840490797546,
+        "f1": 0.22710622710622713
+      },
+      "overlap": {
+        "precision": 0.6545454545454545,
+        "recall": 0.3803680981595092,
+        "f1": 0.48113817633110584
+      }
+    },
+    "as": {
+      "counts": {
+        "gold": 6,
+        "pred": 5,
+        "strict": 4,
+        "over_p": 5,
+        "over_g": 5,
+        "any": 5
+      },
+      "detection_recall": 0.8333333333333334,
+      "strict": {
+        "precision": 0.8,
+        "recall": 0.6666666666666666,
+        "f1": 0.7272727272727272
+      },
+      "overlap": {
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      }
+    },
+    "bn": {
+      "counts": {
+        "gold": 315,
+        "pred": 317,
+        "strict": 269,
+        "over_p": 289,
+        "over_g": 294,
+        "any": 299
+      },
+      "detection_recall": 0.9492063492063492,
+      "strict": {
+        "precision": 0.8485804416403786,
+        "recall": 0.8539682539682539,
+        "f1": 0.8512658227848101
+      },
+      "overlap": {
+        "precision": 0.9116719242902208,
+        "recall": 0.9333333333333333,
+        "f1": 0.9223754701926365
+      }
+    },
+    "ml": {
+      "counts": {
+        "gold": 345,
+        "pred": 358,
+        "strict": 320,
+        "over_p": 336,
+        "over_g": 335,
+        "any": 337
+      },
+      "detection_recall": 0.9768115942028985,
+      "strict": {
+        "precision": 0.8938547486033519,
+        "recall": 0.927536231884058,
+        "f1": 0.910384068278805
+      },
+      "overlap": {
+        "precision": 0.9385474860335196,
+        "recall": 0.9710144927536232,
+        "f1": 0.954504981980072
+      }
+    },
+    "mr": {
+      "counts": {
+        "gold": 269,
+        "pred": 270,
+        "strict": 241,
+        "over_p": 254,
+        "over_g": 257,
+        "any": 260
+      },
+      "detection_recall": 0.966542750929368,
+      "strict": {
+        "precision": 0.8925925925925926,
+        "recall": 0.895910780669145,
+        "f1": 0.894248608534323
+      },
+      "overlap": {
+        "precision": 0.9407407407407408,
+        "recall": 0.9553903345724907,
+        "f1": 0.948008945946731
+      }
+    },
+    "pa": {
+      "counts": {
+        "gold": 223,
+        "pred": 244,
+        "strict": 191,
+        "over_p": 210,
+        "over_g": 211,
+        "any": 214
+      },
+      "detection_recall": 0.9596412556053812,
+      "strict": {
+        "precision": 0.7827868852459017,
+        "recall": 0.8565022421524664,
+        "f1": 0.8179871520342612
+      },
+      "overlap": {
+        "precision": 0.860655737704918,
+        "recall": 0.9461883408071748,
+        "f1": 0.901397562910674
+      }
+    },
+    "te": {
+      "counts": {
+        "gold": 285,
+        "pred": 288,
+        "strict": 252,
+        "over_p": 269,
+        "over_g": 268,
+        "any": 276
+      },
+      "detection_recall": 0.968421052631579,
+      "strict": {
+        "precision": 0.875,
+        "recall": 0.8842105263157894,
+        "f1": 0.8795811518324607
+      },
+      "overlap": {
+        "precision": 0.9340277777777778,
+        "recall": 0.9403508771929825,
+        "f1": 0.9371786621947494
+      }
+    },
+    "kn": {
+      "counts": {
+        "gold": 242,
+        "pred": 241,
+        "strict": 211,
+        "over_p": 226,
+        "over_g": 226,
+        "any": 229
+      },
+      "detection_recall": 0.9462809917355371,
+      "strict": {
+        "precision": 0.8755186721991701,
+        "recall": 0.871900826446281,
+        "f1": 0.8737060041407868
+      },
+      "overlap": {
+        "precision": 0.9377593360995851,
+        "recall": 0.9338842975206612,
+        "f1": 0.9358178053830227
+      }
+    },
+    "gu": {
+      "counts": {
+        "gold": 272,
+        "pred": 279,
+        "strict": 250,
+        "over_p": 262,
+        "over_g": 264,
+        "any": 265
+      },
+      "detection_recall": 0.9742647058823529,
+      "strict": {
+        "precision": 0.8960573476702509,
+        "recall": 0.9191176470588235,
+        "f1": 0.9074410163339381
+      },
+      "overlap": {
+        "precision": 0.9390681003584229,
+        "recall": 0.9705882352941176,
+        "f1": 0.9545680375379519
+      }
+    }
+  }
+}

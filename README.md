@@ -114,6 +114,18 @@ The task is learnable — the architecture reaches 93.4% given real in-domain da
 clinical-vs-news; closing that needs real annotated clinical text (see
 [`GOLD_SET_SPEC.md`](GOLD_SET_SPEC.md)).
 
+### 5. NandiBERT against MuRIL (December 2026)
+
+[`results_nandi/`](results_nandi/README.md) tests FrontiersMind's NandiBERT the same way.
+It found fewer real names than MuRIL-base at both sizes.
+
+MuRIL's scores there differ from the ones above. The measure is the same, but the models
+were retrained: 13.8%, 31.4% and 29.8% (average 25.0%), against 31.8%, 28.2% and 35.2%
+here (average 31.7%). Most of the gap is one weak run, which I can't fully explain, so
+MuRIL varies more between runs than the ± 2.9 below suggests. MuRIL trained on real news
+shows 93.3% there and 93.4% here. That is the same model, scored at full precision instead
+of half precision, which changes one name out of 2,726.
+
 ### Caveats that belong with these numbers
 
 - **Seed variance exceeds evaluation variance.** Retraining at three seeds: MuRIL-base
