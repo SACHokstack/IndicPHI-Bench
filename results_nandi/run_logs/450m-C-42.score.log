@@ -1,0 +1,24 @@
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 238/314 [00:00<00:00, 2351.00it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 2585.78it/s]
+  weight check: 311/311 tensors match the checkpoint (100%)
+  weight check: 2/2 tensors match the checkpoint (100%)
+{
+  "counts": {
+    "gold": 2726,
+    "pred": 2675,
+    "strict": 2259,
+    "over_p": 2470,
+    "over_g": 2478,
+    "any": 2527
+  },
+  "detection_recall": 0.9269992663242846,
+  "strict": {
+    "precision": 0.8444859813084112,
+    "recall": 0.8286867204695525,
+    "f1": 0.8365117570820219
+  },
+  "overlap": {
+    "precision": 0.9233644859813084,
+    "recall": 0.909024211298606,
+    "f1": 0.9161382351422368
+  }
+}

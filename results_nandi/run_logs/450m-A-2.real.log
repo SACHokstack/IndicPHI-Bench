@@ -1,0 +1,47 @@
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 239/314 [00:00<00:00, 2361.34it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 2543.19it/s]
+  weight check: 311/311 tensors match the checkpoint (100%)
+  encoder-muril      hi   303 sents
+  encoder-muril      ta   292 sents
+  encoder-muril      or   204 sents
+  encoder-muril      as    14 sents
+  encoder-muril      bn   322 sents
+  encoder-muril      ml   299 sents
+  encoder-muril      mr   286 sents
+  encoder-muril      pa   271 sents
+  encoder-muril      te   304 sents
+  encoder-muril      kn   267 sents
+  encoder-muril      gu   298 sents
+
+============================================================================================
+PER: type-agnostic detection recall (did the redactor cover it at all?)
+============================================================================================
+tool                    hi    ta    or    as    bn    ml    mr    pa    te    kn    gu    MEAN
+--------------------------------------------------------------------------------------------
+encoder-muril           3     6     0     0     4     4     4     4     6     6     5    3.8%
+
+============================================================================================
+LOC: type-agnostic detection recall (did the redactor cover it at all?)
+============================================================================================
+tool                    hi    ta    or    as    bn    ml    mr    pa    te    kn    gu    MEAN
+--------------------------------------------------------------------------------------------
+encoder-muril           1     4     1     0     0     2     0     2     2     2     1    1.3%
+
+============================================================================================
+ORG: type-agnostic detection recall (did the redactor cover it at all?)
+============================================================================================
+tool                    hi    ta    or    as    bn    ml    mr    pa    te    kn    gu    MEAN
+--------------------------------------------------------------------------------------------
+encoder-muril           0     0     2     0     2     1     0     0     2     2     1    0.8%
+
+============================================================================================
+PER: group-labelled recall (found AND called it a person)
+============================================================================================
+  encoder-muril           3.8%
+
+share of non-space characters flagged (pooled): all text | outside gold spans
+  encoder-muril          0.56% |   0.04%
+
+full results -> results_nandi/real/450m-A-2.json
+
+NOTE: recall only. Naamapadam annotates just PER/ORG/LOC, so other PII the
+models emit is unannotated here and precision is not computable.

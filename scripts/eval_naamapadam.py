@@ -84,12 +84,21 @@ def load_split(path, limit=None):
 def score(name, predictor, docs):
     per_group = defaultdict(lambda: {"n": 0, "any": 0, "grouped": 0})
     gold_chars = covered = 0
+    # Recall alone rewards flagging everything, so also count how much text is flagged.
+    n_chars = n_flagged = n_outside = n_outside_flagged = 0
 
     for doc in docs:
         pred = predictor(doc["text"])
         pchars = set()
         for p in pred:
             pchars.update(range(p["start"], p["end"]))
+
+        gchars = {i for g in doc["gold"] for i in range(g["start"], g["end"])}
+        solid = {i for i, c in enumerate(doc["text"]) if not c.isspace()}
+        n_chars += len(solid)
+        n_flagged += len(solid & pchars)
+        n_outside += len(solid - gchars)
+        n_outside_flagged += len((solid - gchars) & pchars)
 
         for g in doc["gold"]:
             grp = g["group"]
@@ -108,7 +117,12 @@ def score(name, predictor, docs):
             gold_chars += len(chars)
             covered += len(chars & pchars)
 
-    out = {"tool": name, "char_recall": covered / gold_chars if gold_chars else 0.0}
+    out = {"tool": name, "char_recall": covered / gold_chars if gold_chars else 0.0,
+           "flagged_share": n_flagged / n_chars if n_chars else 0.0,
+           "flagged_outside_gold": n_outside_flagged / n_outside if n_outside else 0.0,
+           "char_counts": {"all": n_chars, "flagged": n_flagged,
+                           "outside_gold": n_outside,
+                           "outside_gold_flagged": n_outside_flagged}}
     for grp, st in per_group.items():
         out[grp] = {
             "support": st["n"],
@@ -131,6 +145,8 @@ def main():
     ap.add_argument("--spacy-model",
                     default=str(ROOT / "models" / "spacy" / "en_core_web_lg" / "en_core_web_lg-3.8.0"))
     ap.add_argument("--out", default=str(ROOT / "results_full" / "naamapadam.json"))
+    ap.add_argument("--save-preds", default=None,
+                    help="also write every sentence with its gold and predicted spans")
     args = ap.parse_args()
 
     import predictors as P
@@ -156,6 +172,7 @@ def main():
     langs = args.langs.split(",")
     tools = args.tools.split(",")
     report = {}
+    saved = {}
 
     for tool in tools:
         pred = build(tool)
@@ -165,7 +182,14 @@ def main():
             if not path.exists():
                 continue
             docs = load_split(path, args.limit)
-            report[tool][lang] = score(tool, pred, docs)
+            if args.save_preds:
+                preds = [pred(d["text"]) for d in docs]
+                saved.setdefault(tool, {})[lang] = [
+                    {**d, "pred": p} for d, p in zip(docs, preds)]
+                replay = iter(preds)
+                report[tool][lang] = score(tool, lambda _: next(replay), docs)
+            else:
+                report[tool][lang] = score(tool, pred, docs)
             print(f"  {tool:<18} {lang}  {len(docs):>4} sents", flush=True)
         del pred
 
@@ -198,8 +222,19 @@ def main():
         if vals:
             print(f"  {tool:<20} {sum(vals)/len(vals)*100:>6.1f}%")
 
+    print("\nshare of non-space characters flagged (pooled): all text | outside gold spans")
+    for tool in tools:
+        c = [r["char_counts"] for r in report[tool].values()]
+        tot = {k: sum(x[k] for x in c) for k in c[0]} if c else {}
+        if tot:
+            print(f"  {tool:<20} {tot['flagged']/tot['all']*100:>6.2f}% | "
+                  f"{tot['outside_gold_flagged']/tot['outside_gold']*100:>6.2f}%")
+
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
     Path(args.out).write_text(json.dumps(report, indent=2))
+    if args.save_preds:
+        Path(args.save_preds).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.save_preds).write_text(json.dumps(saved, ensure_ascii=False))
     print(f"\nfull results -> {args.out}")
     print("\nNOTE: recall only. Naamapadam annotates just PER/ORG/LOC, so other PII the")
     print("models emit is unannotated here and precision is not computable.")

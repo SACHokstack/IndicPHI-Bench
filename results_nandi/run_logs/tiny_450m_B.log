@@ -1,0 +1,23 @@
+[transformers] The tokenizer you are loading from 'models/NandiBERT-450M' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+BIO tag set: 101 tags over 50 PII types
+encoding train...
+encoding eval...
+train windows: 376   eval windows: 35
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights:  83%|████████▎ | 260/314 [00:00<00:00, 2590.29it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 2722.76it/s]
+[transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+  weight check: 311/311 tensors match the checkpoint (100%)
+  weight check: 2/2 tensors match the checkpoint (100%)
+parameters: 446M
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:04<00:54,  4.91s/it] 17%|█▋        | 2/12 [00:09<00:45,  4.51s/it] 25%|██▌       | 3/12 [00:13<00:39,  4.43s/it] 33%|███▎      | 4/12 [00:17<00:35,  4.40s/it] 42%|████▏     | 5/12 [00:22<00:30,  4.38s/it] 50%|█████     | 6/12 [00:26<00:26,  4.37s/it] 58%|█████▊    | 7/12 [00:30<00:21,  4.31s/it] 67%|██████▋   | 8/12 [00:35<00:17,  4.32s/it] 75%|███████▌  | 9/12 [00:39<00:13,  4.33s/it] 83%|████████▎ | 10/12 [00:43<00:08,  4.34s/it] 92%|█████████▏| 11/12 [00:48<00:04,  4.33s/it]100%|██████████| 12/12 [00:51<00:00,  4.03s/it]
+  0%|          | 0/5 [00:00<?, ?it/s][A
+ 40%|████      | 2/5 [00:00<00:00,  7.99it/s][A
+ 60%|██████    | 3/5 [00:00<00:00,  5.60it/s][A
+ 80%|████████  | 4/5 [00:00<00:00,  5.01it/s][A
+100%|██████████| 5/5 [00:00<00:00,  4.79it/s][A                                               
+                                             [A100%|██████████| 12/12 [00:52<00:00,  4.03s/it]
+100%|██████████| 5/5 [00:01<00:00,  4.79it/s][A
+                                             [A                                               100%|██████████| 12/12 [00:52<00:00,  4.03s/it]100%|██████████| 12/12 [00:52<00:00,  4.39s/it]
+{'eval_loss': '0.6953', 'eval_runtime': '1.322', 'eval_samples_per_second': '26.47', 'eval_steps_per_second': '3.782', 'epoch': '1'}
+{'train_runtime': '52.74', 'train_samples_per_second': '7.13', 'train_steps_per_second': '0.228', 'train_loss': '7.973', 'epoch': '1'}
+
+saved -> models/tiny-nandi-450m-B/final

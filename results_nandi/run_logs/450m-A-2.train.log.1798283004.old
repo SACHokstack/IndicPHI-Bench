@@ -1,0 +1,46 @@
+[transformers] The tokenizer you are loading from 'models/NandiBERT-450M' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+BIO tag set: 101 tags over 50 PII types
+encoding train...
+encoding eval...
+train windows: 37,178   eval windows: 678
+Loading weights:   0%|          | 0/314 [00:00<?, ?it/s]Loading weights:  90%|████████▉ | 282/314 [00:00<00:00, 2816.42it/s]Loading weights: 100%|██████████| 314/314 [00:00<00:00, 2876.63it/s]
+[transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+  weight check: 311/311 tensors match the checkpoint (100%)
+parameters: 445M
+  0%|          | 0/3486 [00:00<?, ?it/s][W1226 15:32:44.584567612 CUDACachingAllocator.cpp:508] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 20971520, total: 12487294976).
+[W1226 15:32:44.584619730 CUDACachingAllocator.cpp:508] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 20971520, total: 12487294976).
+Traceback (most recent call last):
+  File "/home/sach/Project_Indic_Paper/scripts/train_encoder.py", line 460, in <module>
+    main()
+  File "/home/sach/Project_Indic_Paper/scripts/train_encoder.py", line 439, in main
+    trainer.train()
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1427, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1509, in _inner_training_loop
+    self._run_epoch(
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1763, in _run_epoch
+    self.optimizer.step()
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/lr_scheduler.py", line 166, in wrapper
+    return func.__get__(opt, opt.__class__)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/accelerate/optimizer.py", line 179, in step
+    self.optimizer.step(closure)
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 530, in wrapper
+    out = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 80, in _use_grad
+    ret = func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/adam.py", line 248, in step
+    adam(
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/optimizer.py", line 148, in maybe_fallback
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/adam.py", line 970, in adam
+    func(
+  File "/home/sach/IndicRedact/.venv/lib/python3.12/site-packages/torch/optim/adam.py", line 790, in _multi_tensor_adam
+    exp_avg_sq_sqrt = torch._foreach_sqrt(device_exp_avg_sqs)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.00 MiB. GPU 0 has a total capacity of 11.63 GiB of which 20.00 MiB is free. Process 7253 has 1.14 GiB memory in use. Process 7139 has 34.66 MiB memory in use. Process 7138 has 36.53 MiB memory in use. Process 7642 has 34.28 MiB memory in use. Process 8383 has 108.12 MiB memory in use. Process 6707 has 1.78 GiB memory in use. Including non-PyTorch memory, this process has 8.28 GiB memory in use. Of the allocated memory 8.08 GiB is allocated by PyTorch, and 65.78 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+  0%|          | 0/3486 [00:05<?, ?it/s]

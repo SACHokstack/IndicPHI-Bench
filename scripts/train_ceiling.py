@@ -99,9 +99,14 @@ def main():
     ap.add_argument("--batch-size", type=int, default=16)
     ap.add_argument("--max-len", type=int, default=256)
     ap.add_argument("--lr", type=float, default=3e-5)
+    ap.add_argument("--mlm-head", action="store_true",
+                    help="use the pretrained MaskedLM `head` before the classifier "
+                         "instead of head-norm (see train_encoder.py)")
+    ap.add_argument("--grad-checkpointing", action="store_true",
+                    help="recompute activations to save memory (450M on a 12GB card)")
     args = ap.parse_args()
 
-    tok = AutoTokenizer.from_pretrained(args.base_model)
+    tok = AutoTokenizer.from_pretrained(args.base_model, trust_remote_code=True)
     langs = args.langs.split(",")
 
     train_rows, eval_rows = [], []
@@ -118,7 +123,9 @@ def main():
     train_ds = TokenDS(train_rows, tok, args.max_len)
     eval_ds = TokenDS(eval_rows, tok, args.max_len)
 
-    model = EncoderForTokenClassification(args.base_model, len(CEIL_BIO), head_norm=True)
+    model = EncoderForTokenClassification(args.base_model, len(CEIL_BIO),
+                                          head_norm=not args.mlm_head,
+                                          mlm_head=args.mlm_head)
     for p in model.parameters():
         p.data = p.data.contiguous()
 
@@ -135,6 +142,7 @@ def main():
         per_device_eval_batch_size=args.batch_size,
         num_train_epochs=args.epochs, eval_strategy="epoch", save_strategy="no",
         logging_steps=100, dataloader_num_workers=4,
+        gradient_checkpointing=args.grad_checkpointing,
         bf16=torch.cuda.is_available() and torch.cuda.is_bf16_supported(),
         report_to="none",
     )
@@ -151,7 +159,7 @@ def main():
     (out / "bio_labels.json").write_text(json.dumps(CEIL_BIO))
     (out / "meta.json").write_text(json.dumps({
         "base_model": args.base_model, "max_len": args.max_len, "stride": 0,
-        "head_norm": True, "trained_on": "naamapadam", "langs": langs,
+        "head_norm": not args.mlm_head, "mlm_head": args.mlm_head, "trained_on": "naamapadam", "langs": langs,
         "per_lang": args.per_lang,
     }, indent=2))
     print(f"saved -> {out}")
